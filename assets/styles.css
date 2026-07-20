@@ -1260,14 +1260,15 @@ dialog.is-closing::backdrop {
 }
 
 .menu-dialog__surface {
-  width: calc(100% - 3.75rem);
+  width: calc(100% - 2.5rem);
   height: 100%;
+  margin-inline: auto;
   overflow-y: auto;
-  border-radius: 0 1.75rem 1.75rem 0;
+  border-radius: 1.75rem;
   background: var(--paper-soft);
   opacity: 0;
-  transform: translateX(-2.5rem) scale(.985);
-  transition: transform 1.2s var(--ease-smooth), opacity .78s ease;
+  transform: scale(.985);
+  transition: transform .78s var(--ease-smooth), opacity .78s ease;
   overscroll-behavior: contain;
   scrollbar-width: none;
 }
@@ -1284,7 +1285,7 @@ dialog.is-closing::backdrop {
 
 .menu-dialog.is-closing .menu-dialog__surface {
   opacity: 0;
-  transform: translateX(-1.6rem) scale(.99);
+  transform: scale(.99);
   transition-duration: .72s;
 }
 
