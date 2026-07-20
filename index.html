@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f2eee7">
+  <meta name="description" content="Свет. — кофе, тёплая еда и место, где можно не спешить.">
+  <title>Свет. — кофе и тихие завтраки</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/hero.jpg" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>document.documentElement.classList.add('js', 'intro-pending');</script>
+  <script src="assets/config.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <div class="page-glow" aria-hidden="true"></div>
+  <div class="site-intro" data-site-intro aria-hidden="true">
+    <div class="site-intro__panel site-intro__panel--top"></div>
+    <div class="site-intro__panel site-intro__panel--bottom"></div>
+    <p>Свет<span>.</span></p>
+  </div>
+
+  <header class="site-header" data-site-header>
+    <button class="round-button header-menu" type="button" data-open-nav aria-label="Открыть навигацию" aria-controls="navDialog">
+      <span class="burger-lines" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+    <a class="wordmark" href="#top" aria-label="Свет. На главную">Свет.</a>
+    <button class="header-order" type="button" data-open-cart aria-label="Открыть корзину">
+      <span>Заказ</span>
+      <svg aria-hidden="true"><use href="#icon-bag"></use></svg>
+      <span class="header-order__count" data-cart-count hidden>0</span>
+    </button>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="hero__media" aria-hidden="true">
+        <img src="assets/hero.jpg" alt="" width="960" height="1280" fetchpriority="high" decoding="async" data-hero-image>
+      </div>
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="hero__content page-shell">
+        <p class="eyebrow hero__eyebrow" data-hero-item>Кофейня · каждый день</p>
+        <h1 id="heroTitle" class="hero__title" data-hero-item>Свет<span>.</span></h1>
+        <div class="hero__footer" data-hero-item>
+          <p>Кофе, тёплая еда<br>и место для паузы.</p>
+          <a class="glass-button" href="#menu">
+            Смотреть меню
+            <svg aria-hidden="true"><use href="#icon-arrow-down"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="story section" id="story" aria-labelledby="storyTitle">
+      <div class="page-shell">
+        <div class="section-number reveal" aria-hidden="true">01 / О нас</div>
+        <div class="story__intro">
+          <h2 id="storyTitle" class="display reveal" data-split-lines>Здесь можно<br>не спешить.</h2>
+          <div class="story__copy reveal">
+            <p class="lead">Мы любим ясные вкусы, тёплый свет и тихие утренние ритуалы.</p>
+            <p>Готовим кофе, завтраки и вафли весь день. Можно заглянуть на пять минут или остаться подольше — у окна всегда чуть спокойнее.</p>
+          </div>
+        </div>
+
+        <div class="story__gallery">
+          <figure class="story__portrait media-reveal" data-parallax="0.07">
+            <img src="assets/story.jpg" alt="Светлый стол у окна в кофейне" width="958" height="1280" loading="lazy" decoding="async">
+          </figure>
+          <div class="story__note reveal">
+            <span aria-hidden="true">☼</span>
+            <p>Мягкий свет.<br>Честный кофе.<br>Ничего лишнего.</p>
+          </div>
+          <figure class="story__detail media-reveal" data-parallax="-0.05">
+            <img src="assets/coffee-break.webp" alt="Чашка кофе на светлом столе" width="512" height="279" loading="lazy" decoding="async">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section" id="menu" aria-labelledby="menuTitle">
+      <div class="page-shell menu-section__heading">
+        <div>
+          <div class="section-number reveal" aria-hidden="true">02 / Меню</div>
+          <h2 id="menuTitle" class="display reveal">Меню.</h2>
+        </div>
+        <div class="menu-section__aside reveal">
+          <p>Листайте карточки вбок: пальцем или удерживая курсор. Нажмите на понравившуюся, чтобы открыть категорию.</p>
+          <div class="rail-progress" aria-hidden="true"><span data-rail-progress></span></div>
+        </div>
+      </div>
+
+      <div class="menu-rail-wrap">
+        <p class="menu-status" data-menu-status aria-live="polite">Готовим меню…</p>
+        <div class="menu-rail" data-menu-rail aria-label="Категории меню" tabindex="0"></div>
+      </div>
+    </section>
+
+    <section class="season section" id="season" aria-labelledby="seasonTitle">
+      <div class="page-shell">
+        <div class="section-number reveal" aria-hidden="true">03 / Сейчас</div>
+        <article class="season-card media-reveal">
+          <img src="assets/contest-poster-v2.webp" alt="Постер конкурса «Три вкуса» с тремя сезонными напитками" width="1086" height="1448" loading="lazy" decoding="async">
+          <div class="season-card__shade" aria-hidden="true"></div>
+          <div class="season-card__content reveal">
+            <p class="eyebrow">Свет. × МАРТ Цветы</p>
+            <h2 id="seasonTitle">Три вкуса.<br><em>Одно лето.</em></h2>
+            <button class="glass-button glass-button--light" type="button" data-open-contest>
+              Открыть
+              <svg aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="interlude" aria-label="Атмосфера кофейни">
+      <div class="interlude__media media-reveal">
+        <img src="assets/coffee-interior-v2.webp" alt="Солнечный стол в интерьере кофейни" width="2000" height="1125" loading="lazy" decoding="async" data-parallax="0.06">
+      </div>
+      <p class="interlude__quote reveal">«Иногда нужен<br>только кофе <em>и свет</em>»</p>
+    </section>
+
+    <section class="quick-order section" id="order" aria-labelledby="orderTitle">
+      <div class="page-shell quick-order__grid">
+        <div class="quick-order__intro">
+          <div class="section-number section-number--light reveal" aria-hidden="true">04 / Заказать</div>
+          <h2 id="orderTitle" class="display display--light reveal">Расскажите,<br>чего хочется.</h2>
+          <p class="reveal">Соберите корзину в меню или оставьте свободную заявку — мы уточним детали по телефону.</p>
+        </div>
+
+        <form class="request-form reveal" data-quick-form novalidate>
+          <label class="field field--large">
+            <span>Ваш заказ</span>
+            <textarea name="comment" rows="3" minlength="3" required placeholder="Например: два капучино и сладкую вафлю"></textarea>
+          </label>
+          <div class="request-form__row">
+            <label class="field">
+              <span>Имя</span>
+              <input type="text" name="name" autocomplete="name" minlength="2" required placeholder="Как к вам обращаться">
+            </label>
+            <label class="field">
+              <span>Телефон</span>
+              <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required placeholder="+7 900 000-00-00">
+            </label>
+          </div>
+          <label class="field">
+            <span>Адрес <small>если нужна доставка</small></span>
+            <input type="text" name="address" autocomplete="street-address" placeholder="Улица, дом, квартира">
+          </label>
+          <p class="form-status" data-form-status aria-live="polite"></p>
+          <button class="submit-button" type="submit">
+            <span>Отправить заявку</span>
+            <svg aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+          </button>
+          <p class="form-note">Нажимая кнопку, вы соглашаетесь на обработку данных для связи по заказу.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="page-shell footer__grid">
+      <a class="footer__brand" href="#top">Свет.</a>
+      <div class="footer__column">
+        <p class="footer__label">Навигация</p>
+        <a href="#story">О кофейне</a>
+        <a href="#menu">Меню</a>
+        <a href="#order">Заказать</a>
+      </div>
+      <div class="footer__column">
+        <p class="footer__label">Мы на связи</p>
+        <a href="#" data-contact-link>Телефон скоро появится</a>
+        <a href="#">Telegram</a>
+        <a href="#">Instagram</a>
+      </div>
+      <p class="footer__small">© 2026 Свет.<br>Каждый день · 08:00–22:00</p>
+    </div>
+  </footer>
+
+  <button class="cart-fab" type="button" data-cart-fab data-open-cart aria-label="Открыть корзину" hidden>
+    <span class="cart-fab__icon"><svg aria-hidden="true"><use href="#icon-bag"></use></svg></span>
+    <span class="cart-fab__label">Корзина</span>
+    <span class="cart-fab__count" data-cart-count>0</span>
+  </button>
+
+  <dialog class="nav-dialog" id="navDialog" aria-label="Навигация">
+    <div class="nav-dialog__top">
+      <span class="wordmark">Свет.</span>
+      <button class="round-button round-button--light" type="button" data-close-nav aria-label="Закрыть навигацию">
+        <svg aria-hidden="true"><use href="#icon-close"></use></svg>
+      </button>
+    </div>
+    <nav class="nav-dialog__links" aria-label="Основная навигация">
+      <a href="#story"><span>01</span>О кофейне</a>
+      <a href="#menu"><span>02</span>Меню</a>
+      <a href="#season"><span>03</span>Сейчас</a>
+      <a href="#order"><span>04</span>Заказать</a>
+    </nav>
+    <div class="nav-dialog__bottom">
+      <p>Кофе · завтраки · тишина</p>
+      <p>Каждый день · 08:00–22:00</p>
+    </div>
+  </dialog>
+
+  <dialog class="menu-dialog" id="menuDialog" aria-labelledby="menuDialogTitle">
+    <div class="menu-dialog__surface">
+      <header class="menu-dialog__hero">
+        <img src="assets/menu-coffee.webp" alt="" width="1122" height="1402" data-dialog-image>
+        <div class="menu-dialog__hero-shade" aria-hidden="true"></div>
+        <div class="menu-dialog__title">
+          <p class="eyebrow" data-dialog-eyebrow>Меню</p>
+          <h2 id="menuDialogTitle" data-dialog-title>Кофе</h2>
+          <p data-dialog-description>Классика и авторские напитки</p>
+        </div>
+      </header>
+      <div class="menu-dialog__body">
+        <nav class="category-tabs" aria-label="Разделы категории" data-category-tabs></nav>
+        <div class="product-list" data-product-list></div>
+        <div class="menu-dialog__extras" data-menu-extras></div>
+      </div>
+    </div>
+    <button class="round-button menu-dialog__close" type="button" data-close-menu-dialog aria-label="Закрыть меню">
+      <svg aria-hidden="true"><use href="#icon-close"></use></svg>
+    </button>
+    <div class="dialog-scroll-track" aria-hidden="true"><span data-menu-dialog-progress></span></div>
+  </dialog>
+
+  <dialog class="contest-dialog" id="contestDialog" aria-labelledby="contestDialogTitle">
+    <div class="contest-dialog__surface">
+      <header class="contest-dialog__header">
+        <div>
+          <p class="eyebrow">Свет. × МАРТ Цветы</p>
+          <h2 id="contestDialogTitle">Три вкуса.</h2>
+          <p>Специальное меню конкурса</p>
+        </div>
+        <button class="round-button" type="button" data-close-contest aria-label="Закрыть конкурсное меню">
+          <svg aria-hidden="true"><use href="#icon-close"></use></svg>
+        </button>
+      </header>
+      <div class="contest-dialog__content">
+        <div class="contest-products" data-contest-products></div>
+        <section class="contest-rules" aria-labelledby="contestRulesTitle">
+          <p class="eyebrow">Розыгрыш iPhone Air</p>
+          <h3 id="contestRulesTitle">Как участвовать</h3>
+          <ol>
+            <li><span>01</span><p>Купить любой напиток из специального меню.</p></li>
+            <li><span>02</span><p>Зарегистрировать чек у бариста.</p></li>
+            <li><span>03</span><p>Выложить сторис в любой социальной сети с отметками <strong>@svet.ishim</strong> и <strong>@mart_flowers</strong>.</p></li>
+          </ol>
+          <div class="contest-rules__note">
+            <p>Отметка в сторис требуется только при регистрации первого чека. Последующие чеки можно регистрировать без публикации.</p>
+            <p>Каждый чек регистрируется отдельно при покупке напитка. Чем больше зарегистрированных чеков, тем больше шансов выиграть iPhone Air.</p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="cart-dialog" id="cartDialog" aria-labelledby="cartTitle">
+    <div class="cart-dialog__surface">
+      <header class="sheet-header">
+        <div>
+          <p class="eyebrow">Ваш выбор</p>
+          <h2 id="cartTitle">Корзина</h2>
+        </div>
+        <button class="round-button" type="button" data-close-cart aria-label="Закрыть корзину">
+          <svg aria-hidden="true"><use href="#icon-close"></use></svg>
+        </button>
+      </header>
+      <div class="cart-dialog__content">
+        <div data-cart-view>
+          <div class="cart-list" data-cart-list></div>
+          <div class="cart-summary" data-cart-summary hidden>
+            <div><span>Итого</span><strong data-cart-total>0 ₽</strong></div>
+            <button class="submit-button" type="button" data-start-checkout>
+              <span>Перейти к оформлению</span>
+              <svg aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+            </button>
+          </div>
+        </div>
+        <form class="checkout-form" data-checkout-form hidden novalidate>
+          <button class="text-button" type="button" data-back-to-cart>
+            <svg aria-hidden="true"><use href="#icon-arrow-left"></use></svg>
+            Назад к составу
+          </button>
+          <h3>Куда привезти?</h3>
+          <label class="field field--paper">
+            <span>Имя</span>
+            <input type="text" name="name" autocomplete="name" minlength="2" required placeholder="Ваше имя">
+          </label>
+          <label class="field field--paper">
+            <span>Телефон</span>
+            <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required placeholder="+7 900 000-00-00">
+          </label>
+          <label class="field field--paper">
+            <span>Адрес</span>
+            <input type="text" name="address" autocomplete="street-address" minlength="5" required placeholder="Улица, дом, квартира">
+          </label>
+          <label class="field field--paper">
+            <span>Комментарий</span>
+            <textarea name="comment" rows="2" placeholder="Домофон, пожелания к заказу"></textarea>
+          </label>
+          <p class="form-status" data-checkout-status aria-live="polite"></p>
+          <button class="submit-button" type="submit">
+            <span data-checkout-label>Заказать</span>
+            <svg aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="success-dialog" id="successDialog" aria-labelledby="successTitle">
+    <div class="success-dialog__light" aria-hidden="true"></div>
+    <div class="success-dialog__mark" aria-hidden="true">
+      <svg><use href="#icon-check"></use></svg>
+    </div>
+    <p class="eyebrow">Готово</p>
+    <h2 id="successTitle">Заявка отправлена.</h2>
+    <p data-success-text>Мы свяжемся с вами по указанному номеру, чтобы подтвердить детали.</p>
+    <a class="text-button success-dialog__phone" href="#" data-success-phone hidden></a>
+    <button class="submit-button" type="button" data-close-success><span>Вернуться на сайт</span></button>
+  </dialog>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+  <svg class="icon-sprite" aria-hidden="true">
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-bag" viewBox="0 0 24 24"><path d="M5 8.5h14l-1 12H6l-1-12Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></symbol>
+    <symbol id="icon-arrow-down" viewBox="0 0 24 24"><path d="M12 4v16m0 0 6-6m-6 6-6-6"/></symbol>
+    <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M20 12H4m0 0 6-6m-6 6 6 6"/></symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16m0 0-6-6m6 6-6 6"/></symbol>
+    <symbol id="icon-arrow-up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M8 5h11v11"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="icon-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+  </svg>
+</body>
+</html>
